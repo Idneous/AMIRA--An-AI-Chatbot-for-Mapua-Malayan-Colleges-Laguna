@@ -1,0 +1,1183 @@
+source_csv_record,intent,group_id,split,provenance,synthetic_addition
+2,Program Inquiry,program.licensure,validation,source,False
+3,Program Inquiry,program.duration,train,source,False
+4,Scholarship Inquiry,scholarship.availability,train,wording_edited,False
+5,General Inquiry,general.greeting,validation,wording_edited,False
+6,Admission Requirements,admission.document-submission,train,source,False
+7,Payment/Fee Concern,payment.payment-channel,train,source,False
+8,Scholarship Inquiry,scholarship.renewal,test,source,False
+9,Enrollment Schedule,schedule.class-start,train,source,False
+10,Student Services Concern,services.locker,test,source,False
+11,Treasury Concern,treasury.billing-statement,train,source,False
+12,Application Process,application.after-submission,test,source,False
+13,Program Inquiry,program.offerings,train,source,False
+14,Tuition Inquiry,tuition.tuition-estimate,train,source,False
+15,Program Inquiry,program.licensure,validation,source,False
+16,Tuition Inquiry,tuition.tuition-estimate,train,source,False
+17,Scholarship Inquiry,scholarship.availability,train,source,False
+18,Failed Exam/Retake,failed.appeal,test,source,False
+19,Tuition Inquiry,tuition.down-payment,train,source,False
+20,General Inquiry,general.greeting,validation,source,False
+21,Admission Requirements,admission.document-submission,train,wording_edited,False
+22,Admission Requirements,admission.document-submission,train,source,False
+23,Application Process,application.form-submission,train,source,False
+24,Admission Requirements,admission.program-checklist,test,source,False
+25,Scholarship Inquiry,scholarship.application,train,source,False
+26,Application Process,application.walk-in,train,source,False
+27,Tuition Inquiry,tuition.tuition-estimate,train,wording_edited,False
+28,Payment/Fee Concern,payment.payment-channel,train,source,False
+29,Student Services Concern,services.extracurricular,train,wording_edited,False
+30,Transferee Inquiry,transfer.transfer-documents,train,source,False
+31,Mid-Enrollment Program Change,change.after-enrollment,train,source,False
+32,Institutional USP / Program Comparison,comparison.institutional-advantages,train,source,False
+33,Treasury Concern,treasury.discount-on-bill,train,source,False
+34,Program Inquiry,program.curriculum,train,source,False
+35,Registrar Concern,registrar.document-cost,test,source,False
+36,Admission Requirements,admission.document-submission,train,wording_edited,False
+37,Enrollment Schedule,schedule.application-window,train,source,False
+38,Registrar Concern,registrar.document-request,train,source,False
+39,Transferee Inquiry,transfer.transfer-documents,train,source,False
+40,Transferee Inquiry,transfer.transfer-process,validation,source,False
+41,Enrollment Schedule,schedule.class-start,train,source,False
+42,Admission Requirements,admission.document-submission,train,wording_edited,False
+43,Enrollment Schedule,schedule.registration-window,test,source,False
+44,Program Inquiry,program.offerings,train,source,False
+45,Tuition Inquiry,tuition.tuition-estimate,train,source,False
+46,Application Process,application.walk-in,train,source,False
+47,Tuition Inquiry,tuition.tuition-estimate,train,source,False
+48,Program Inquiry,program.curriculum,train,source,False
+49,General Inquiry,general.unspecified-question,train,source,False
+50,Failed Exam/Retake,failed.conditional-admission,train,source,False
+51,Failed Exam/Retake,failed.next-steps,train,source,False
+52,Tuition Inquiry,tuition.estimated-breakdown,test,source,False
+53,Admission Requirements,admission.document-submission,train,wording_edited,False
+54,Admission Requirements,admission.program-checklist,test,source,False
+55,Program Inquiry,program.offerings,train,source,False
+56,Institutional USP / Program Comparison,comparison.external-program-comparison,train,source,False
+57,Admission Requirements,admission.document-submission,train,wording_edited,False
+58,Program Inquiry,program.specializations,test,source,False
+59,Transferee Inquiry,transfer.credit-evaluation,train,source,False
+60,Treasury Concern,treasury.clearance,train,source,False
+61,Enrollment Schedule,schedule.enrollment-window,train,source,False
+62,Institutional USP / Program Comparison,comparison.asu-partnership,train,source,False
+63,Tuition Inquiry,tuition.tuition-estimate,train,source,False
+64,Payment/Fee Concern,payment.payment-channel,train,wording_edited,False
+65,Payment/Fee Concern,payment.payment-channel,train,source,False
+66,Payment/Fee Concern,payment.payment-channel,train,source,False
+67,Failed Exam/Retake,failed.conditional-admission,train,source,False
+68,Payment/Fee Concern,payment.payment-channel,train,source,False
+69,Application Process,application.form-completion,validation,source,False
+70,Mid-Enrollment Program Change,change.after-payment,train,source,False
+71,Payment/Fee Concern,payment.payment-channel,train,source,False
+72,Tuition Inquiry,tuition.tuition-estimate,train,source,False
+73,Treasury Concern,treasury.discount-on-bill,train,source,False
+74,Transferee Inquiry,transfer.credit-evaluation,train,source,False
+75,Program Inquiry,program.duration,train,source,False
+76,Institutional USP / Program Comparison,comparison.external-program-comparison,train,source,False
+77,Transferee Inquiry,transfer.transfer-availability,test,source,False
+78,Failed Exam/Retake,failed.next-steps,train,source,False
+80,Program Inquiry,program.offerings,train,source,False
+81,Enrollment Schedule,schedule.application-window,train,source,False
+82,Payment/Fee Concern,payment.payment-channel,train,source,False
+83,Scholarship Inquiry,scholarship.availability,train,source,False
+84,Registrar Concern,registrar.document-request,train,source,False
+85,Admission Requirements,admission.document-submission,train,wording_edited,False
+86,Transferee Inquiry,transfer.transfer-availability,test,source,False
+87,Enrollment Schedule,schedule.late-enrollment,validation,source,False
+88,Entrance Examination,exam.review-materials,validation,wording_edited,False
+89,Program Inquiry,program.curriculum,train,source,False
+90,Entrance Examination,exam.booking,validation,source,False
+91,Payment/Fee Concern,payment.payment-channel,train,source,False
+92,Failed Exam/Retake,failed.alternate-program,train,source,False
+93,Entrance Examination,exam.coverage,train,source,False
+94,Tuition Inquiry,tuition.installment-cost,train,source,False
+95,Tuition Inquiry,tuition.tuition-estimate,train,source,False
+96,Transferee Inquiry,transfer.transfer-process,validation,context_added,False
+97,Admission Requirements,admission.document-submission,train,wording_edited,False
+98,Scholarship Inquiry,scholarship.application,train,source,False
+99,Entrance Examination,exam.exam-day-materials,train,source,False
+100,Application Process,application.form-submission,train,source,False
+101,Scholarship Inquiry,scholarship.eligibility,train,source,False
+102,General Inquiry,general.unspecified-question,train,source,False
+103,Payment/Fee Concern,payment.payment-channel,train,source,False
+104,Tuition Inquiry,tuition.installment-cost,train,source,False
+105,Failed Exam/Retake,failed.conditional-admission,train,source,False
+106,Application Process,application.online-application,train,source,False
+107,Registrar Concern,registrar.document-request,train,source,False
+108,Institutional USP / Program Comparison,comparison.institutional-advantages,train,source,False
+109,Payment/Fee Concern,payment.payment-channel,train,source,False
+110,Admission Requirements,admission.academic-eligibility,validation,source,False
+111,General Inquiry,general.bot-identity,train,wording_edited,False
+112,General Inquiry,general.help-request,test,source,False
+113,Entrance Examination,exam.program-exam,train,source,False
+114,General Inquiry,general.unspecified-question,train,source,False
+115,Entrance Examination,exam.program-exam,train,source,False
+116,Admission Requirements,admission.document-submission,train,source,False
+117,Failed Exam/Retake,failed.alternate-program,train,source,False
+118,Tuition Inquiry,tuition.installment-cost,train,source,False
+119,Program Inquiry,program.specializations,test,source,False
+121,Mid-Enrollment Program Change,change.between-programs,test,source,False
+122,Registrar Concern,registrar.document-request,train,source,False
+123,Enrollment Schedule,schedule.class-start,train,source,False
+124,Admission Requirements,admission.document-submission,train,wording_edited,False
+125,Admission Requirements,admission.document-submission,train,source,False
+126,Treasury Concern,treasury.billing-contact,train,source,False
+127,Tuition Inquiry,tuition.miscellaneous-cost,validation,source,False
+128,Admission Requirements,admission.incomplete-documents,validation,source,False
+129,Program Inquiry,program.licensure,validation,source,False
+130,Admission Requirements,admission.document-submission,train,source,False
+131,Application Process,application.walk-in,train,source,False
+132,Treasury Concern,treasury.clearance,train,source,False
+133,Entrance Examination,exam.room-assignment,train,wording_edited,False
+134,Failed Exam/Retake,failed.appeal,test,source,False
+135,Program Inquiry,program.curriculum,train,source,False
+136,Registrar Concern,registrar.document-request,train,source,False
+137,Tuition Inquiry,tuition.tuition-estimate,train,source,False
+138,Registrar Concern,registrar.document-cost,test,source,False
+139,Scholarship Inquiry,scholarship.availability,train,source,False
+140,Payment/Fee Concern,payment.transaction-failure,validation,source,False
+141,General Inquiry,general.help-request,test,wording_edited,False
+142,Program Inquiry,program.offerings,train,source,False
+143,Tuition Inquiry,tuition.tuition-estimate,train,source,False
+144,Program Inquiry,program.offerings,train,source,False
+145,Registrar Concern,registrar.document-request,train,source,False
+146,Failed Exam/Retake,failed.retake,validation,source,False
+147,Tuition Inquiry,tuition.tuition-estimate,train,source,False
+148,Admission Requirements,admission.document-submission,train,wording_edited,False
+149,Program Inquiry,program.curriculum,train,source,False
+150,Transferee Inquiry,transfer.credit-evaluation,train,source,False
+151,Mid-Enrollment Program Change,change.before-classes,validation,source,False
+152,Tuition Inquiry,tuition.installment-cost,train,source,False
+153,Mid-Enrollment Program Change,change.after-enrollment,train,source,False
+154,Registrar Concern,registrar.document-turnaround,validation,source,False
+155,Transferee Inquiry,transfer.transfer-documents,train,source,False
+156,Admission Requirements,admission.document-submission,train,source,False
+158,Entrance Examination,exam.exam-day-materials,train,source,False
+159,Tuition Inquiry,tuition.estimated-breakdown,test,source,False
+160,Mid-Enrollment Program Change,change.change-fee,test,source,False
+163,Failed Exam/Retake,failed.alternate-program,train,source,False
+165,Student Services Concern,services.tryouts,validation,source,False
+166,Program Inquiry,program.offerings,train,source,False
+167,Scholarship Inquiry,scholarship.eligibility,train,source,False
+168,Transferee Inquiry,transfer.transfer-documents,train,source,False
+169,Scholarship Inquiry,scholarship.validation,validation,source,False
+170,Registrar Concern,registrar.document-request,train,source,False
+171,Treasury Concern,treasury.billing-statement,train,source,False
+172,Mid-Enrollment Program Change,change.after-enrollment,train,source,False
+173,Program Inquiry,program.specializations,test,source,False
+174,Transferee Inquiry,transfer.transfer-process,validation,context_added,False
+175,Payment/Fee Concern,payment.payment-channel,train,source,False
+176,Tuition Inquiry,tuition.tuition-estimate,train,source,False
+177,Application Process,application.application-start,train,source,False
+178,Transferee Inquiry,transfer.transfer-process,validation,context_added,False
+179,Program Inquiry,program.specializations,test,source,False
+180,Scholarship Inquiry,scholarship.availability,train,source,False
+181,Failed Exam/Retake,failed.alternate-program,train,source,False
+182,Transferee Inquiry,transfer.transfer-documents,train,source,False
+183,Tuition Inquiry,tuition.miscellaneous-cost,validation,source,False
+184,Application Process,application.form-submission,train,source,False
+185,Failed Exam/Retake,failed.appeal,test,source,False
+186,Failed Exam/Retake,failed.alternate-program,train,source,False
+187,Tuition Inquiry,tuition.installment-cost,train,source,False
+188,Program Inquiry,program.duration,train,source,False
+189,Tuition Inquiry,tuition.down-payment,train,source,False
+190,Tuition Inquiry,tuition.tuition-estimate,train,wording_edited,False
+191,Entrance Examination,exam.venue,train,source,False
+192,Scholarship Inquiry,scholarship.availability,train,source,False
+193,Tuition Inquiry,tuition.tuition-estimate,train,source,False
+194,General Inquiry,general.help-request,test,wording_edited,False
+195,Treasury Concern,treasury.refund-request,validation,source,False
+196,Mid-Enrollment Program Change,change.during-enrollment,train,source,False
+197,Enrollment Schedule,schedule.academic-calendar,test,source,False
+198,Admission Requirements,admission.document-submission,train,source,False
+199,Program Inquiry,program.offerings,train,source,False
+200,Application Process,application.application-start,train,source,False
+201,Payment/Fee Concern,payment.payment-channel,train,source,False
+202,Scholarship Inquiry,scholarship.availability,train,source,False
+203,Payment/Fee Concern,payment.payment-channel,train,source,False
+204,Transferee Inquiry,transfer.credit-evaluation,train,source,False
+205,Institutional USP / Program Comparison,comparison.obe,test,source,False
+206,Failed Exam/Retake,failed.next-steps,train,source,False
+207,Program Inquiry,program.curriculum,train,source,False
+208,Program Inquiry,program.curriculum,train,source,False
+209,Mid-Enrollment Program Change,change.during-enrollment,train,source,False
+210,General Inquiry,general.help-request,test,source,False
+211,Admission Requirements,admission.document-submission,train,source,False
+212,Application Process,application.form-completion,validation,source,False
+213,Payment/Fee Concern,payment.late-payment,validation,wording_edited,False
+214,Tuition Inquiry,tuition.down-payment,train,source,False
+215,Program Inquiry,program.duration,train,source,False
+216,Failed Exam/Retake,failed.conditional-admission,train,source,False
+217,Scholarship Inquiry,scholarship.validation,validation,source,False
+218,Payment/Fee Concern,payment.payment-channel,train,source,False
+219,Enrollment Schedule,schedule.class-start,train,source,False
+220,Entrance Examination,exam.booking,validation,source,False
+221,Entrance Examination,exam.coverage,train,wording_edited,False
+222,Program Inquiry,program.curriculum,train,source,False
+223,Tuition Inquiry,tuition.tuition-estimate,train,source,False
+224,Student Services Concern,services.id-services,train,source,False
+226,Admission Requirements,admission.document-submission,train,wording_edited,False
+227,Tuition Inquiry,tuition.estimated-breakdown,test,source,False
+228,Admission Requirements,admission.document-submission,train,source,False
+229,Scholarship Inquiry,scholarship.eligibility,train,source,False
+230,Transferee Inquiry,transfer.transfer-availability,test,source,False
+231,Enrollment Schedule,schedule.enrollment-window,train,source,False
+232,Failed Exam/Retake,failed.retake,validation,source,False
+233,Admission Requirements,admission.document-submission,train,wording_edited,False
+234,Tuition Inquiry,tuition.tuition-estimate,train,source,False
+235,Scholarship Inquiry,scholarship.availability,train,wording_edited,False
+236,Entrance Examination,exam.exam-day-materials,train,source,False
+237,Payment/Fee Concern,payment.payment-channel,train,source,False
+238,Payment/Fee Concern,payment.payment-channel,train,source,False
+239,Institutional USP / Program Comparison,comparison.institutional-advantages,train,source,False
+240,Admission Requirements,admission.document-submission,train,wording_edited,False
+241,Application Process,application.status,test,source,False
+243,Admission Requirements,admission.document-submission,train,wording_edited,False
+244,Program Inquiry,program.curriculum,train,source,False
+245,Tuition Inquiry,tuition.down-payment,train,source,False
+246,Registrar Concern,registrar.document-request,train,source,False
+247,Program Inquiry,program.offerings,train,source,False
+248,Payment/Fee Concern,payment.payment-channel,train,source,False
+249,Entrance Examination,exam.exam-date,train,source,False
+250,Treasury Concern,treasury.billing-contact,train,source,False
+251,Mid-Enrollment Program Change,change.during-enrollment,train,source,False
+252,Application Process,application.channel-choice,test,wording_edited,False
+253,Admission Requirements,admission.document-submission,train,source,False
+254,Program Inquiry,program.duration,train,source,False
+255,Tuition Inquiry,tuition.tuition-estimate,train,source,False
+256,General Inquiry,general.greeting,validation,source,False
+257,Mid-Enrollment Program Change,change.during-enrollment,train,source,False
+258,Application Process,application.application-link,train,source,False
+259,Admission Requirements,admission.document-submission,train,wording_edited,False
+260,General Inquiry,general.unspecified-question,train,source,False
+261,Enrollment Schedule,schedule.registration-window,test,source,False
+262,Application Process,application.walk-in,train,wording_edited,False
+263,Program Inquiry,program.curriculum,train,source,False
+264,Failed Exam/Retake,failed.next-steps,train,source,False
+265,Transferee Inquiry,transfer.credit-evaluation,train,source,False
+266,Admission Requirements,admission.document-submission,train,source,False
+267,Application Process,application.application-link,train,source,False
+268,Scholarship Inquiry,scholarship.validation,validation,source,False
+269,Enrollment Schedule,schedule.enrollment-window,train,source,False
+270,Payment/Fee Concern,payment.proof-submission,validation,source,False
+271,Payment/Fee Concern,payment.payment-channel,train,source,False
+272,Scholarship Inquiry,scholarship.application,train,source,False
+273,Mid-Enrollment Program Change,change.after-payment,train,source,False
+274,Entrance Examination,exam.exam-fee-amount,test,source,False
+275,Mid-Enrollment Program Change,change.before-classes,validation,source,False
+276,Failed Exam/Retake,failed.alternate-program,train,source,False
+277,Failed Exam/Retake,failed.conditional-admission,train,source,False
+278,Program Inquiry,program.specializations,test,source,False
+279,Application Process,application.online-application,train,wording_edited,False
+280,Application Process,application.application-link,train,source,False
+281,Program Inquiry,program.specializations,test,source,False
+282,Scholarship Inquiry,scholarship.validation,validation,source,False
+283,Failed Exam/Retake,failed.appeal,test,source,False
+284,Admission Requirements,admission.document-submission,train,wording_edited,False
+285,Payment/Fee Concern,payment.payment-channel,train,source,False
+286,General Inquiry,general.unspecified-question,train,source,False
+287,Payment/Fee Concern,payment.payment-channel,train,source,False
+288,Treasury Concern,treasury.clearance,train,source,False
+289,Program Inquiry,program.licensure,validation,source,False
+290,Transferee Inquiry,transfer.transfer-documents,train,source,False
+291,Admission Requirements,admission.document-submission,train,wording_edited,False
+292,Payment/Fee Concern,payment.payment-channel,train,source,False
+293,Enrollment Schedule,schedule.reservation-window,train,source,False
+294,Tuition Inquiry,tuition.installment-cost,train,source,False
+295,Scholarship Inquiry,scholarship.validation,validation,source,False
+296,Transferee Inquiry,transfer.transfer-process,validation,context_added,False
+297,Scholarship Inquiry,scholarship.eligibility,train,source,False
+298,Application Process,application.application-start,train,source,False
+299,Program Inquiry,program.duration,train,source,False
+300,Transferee Inquiry,transfer.transfer-documents,train,source,False
+302,Admission Requirements,admission.document-submission,train,wording_edited,False
+303,Enrollment Schedule,schedule.enrollment-window,train,source,False
+304,Mid-Enrollment Program Change,change.after-payment,train,source,False
+305,Scholarship Inquiry,scholarship.validation,validation,source,False
+306,Enrollment Schedule,schedule.late-enrollment,validation,source,False
+307,Tuition Inquiry,tuition.estimated-breakdown,test,source,False
+308,Admission Requirements,admission.program-checklist,test,source,False
+309,Institutional USP / Program Comparison,comparison.asu-partnership,train,source,False
+310,Failed Exam/Retake,failed.conditional-admission,train,source,False
+311,Scholarship Inquiry,scholarship.availability,train,source,False
+312,Registrar Concern,registrar.document-cost,test,source,False
+313,Enrollment Schedule,schedule.registration-window,test,source,False
+314,Tuition Inquiry,tuition.miscellaneous-cost,validation,source,False
+315,Payment/Fee Concern,payment.payment-channel,train,source,False
+316,Application Process,application.online-application,train,source,False
+317,Program Inquiry,program.curriculum,train,source,False
+318,Program Inquiry,program.curriculum,train,source,False
+319,Admission Requirements,admission.document-submission,train,wording_edited,False
+320,Payment/Fee Concern,payment.payment-channel,train,source,False
+321,General Inquiry,general.greeting,validation,source,False
+322,Program Inquiry,program.specializations,test,source,False
+323,Program Inquiry,program.curriculum,train,source,False
+324,Program Inquiry,program.licensure,validation,source,False
+325,Application Process,application.form-completion,validation,source,False
+326,Scholarship Inquiry,scholarship.eligibility,train,source,False
+327,Scholarship Inquiry,scholarship.application,train,source,False
+328,Transferee Inquiry,transfer.transfer-availability,test,source,False
+329,Program Inquiry,program.curriculum,train,source,False
+330,Student Services Concern,services.wellness,train,source,False
+331,Tuition Inquiry,tuition.tuition-estimate,train,source,False
+332,Program Inquiry,program.curriculum,train,source,False
+334,Program Inquiry,program.curriculum,train,source,False
+335,Program Inquiry,program.accreditation,train,source,False
+336,Student Services Concern,services.lost-and-found,train,source,False
+337,Program Inquiry,program.licensure,validation,source,False
+338,Enrollment Schedule,schedule.enrollment-window,train,source,False
+339,Application Process,application.walk-in,train,source,False
+340,Institutional USP / Program Comparison,comparison.institutional-advantages,train,source,False
+341,Admission Requirements,admission.document-submission,train,wording_edited,False
+342,Failed Exam/Retake,failed.next-steps,train,source,False
+343,Institutional USP / Program Comparison,comparison.institutional-advantages,train,source,False
+344,Enrollment Schedule,schedule.enrollment-window,train,source,False
+345,Scholarship Inquiry,scholarship.validation,validation,source,False
+346,Tuition Inquiry,tuition.down-payment,train,source,False
+347,Failed Exam/Retake,failed.alternate-program,train,source,False
+348,Enrollment Schedule,schedule.enrollment-window,train,source,False
+349,Program Inquiry,program.licensure,validation,source,False
+350,Tuition Inquiry,tuition.tuition-estimate,train,source,False
+351,General Inquiry,general.unspecified-question,train,wording_edited,False
+352,Registrar Concern,registrar.document-turnaround,validation,source,False
+353,Admission Requirements,admission.document-submission,train,wording_edited,False
+354,Payment/Fee Concern,payment.payment-channel,train,source,False
+355,Entrance Examination,exam.program-exam,train,source,False
+356,Tuition Inquiry,tuition.miscellaneous-cost,validation,source,False
+357,Mid-Enrollment Program Change,change.after-payment,train,source,False
+358,Program Inquiry,program.curriculum,train,source,False
+359,Entrance Examination,exam.program-exam,train,source,False
+360,Tuition Inquiry,tuition.estimated-breakdown,test,source,False
+361,Scholarship Inquiry,scholarship.availability,train,wording_edited,False
+362,Transferee Inquiry,transfer.transfer-documents,train,source,False
+363,Payment/Fee Concern,payment.payment-channel,train,source,False
+364,Admission Requirements,admission.program-checklist,test,source,False
+365,Entrance Examination,exam.exam-date,train,source,False
+366,Admission Requirements,admission.program-checklist,test,source,False
+368,Admission Requirements,admission.document-submission,train,wording_edited,False
+369,Failed Exam/Retake,failed.alternate-program,train,source,False
+370,Entrance Examination,exam.program-exam,train,source,False
+371,Transferee Inquiry,transfer.transfer-documents,train,source,False
+372,Program Inquiry,program.curriculum,train,source,False
+373,Tuition Inquiry,tuition.tuition-estimate,train,source,False
+374,Tuition Inquiry,tuition.tuition-estimate,train,source,False
+375,Program Inquiry,program.curriculum,train,source,False
+376,Admission Requirements,admission.document-submission,train,wording_edited,False
+377,Tuition Inquiry,tuition.tuition-estimate,train,wording_edited,False
+378,Transferee Inquiry,transfer.credit-evaluation,train,source,False
+380,Program Inquiry,program.offerings,train,source,False
+381,Student Services Concern,services.extracurricular,train,source,False
+382,Failed Exam/Retake,failed.next-steps,train,source,False
+383,Failed Exam/Retake,failed.alternate-program,train,source,False
+384,Tuition Inquiry,tuition.installment-cost,train,wording_edited,False
+385,Admission Requirements,admission.document-submission,train,wording_edited,False
+387,Application Process,application.online-application,train,source,False
+388,Program Inquiry,program.curriculum,train,source,False
+389,Admission Requirements,admission.document-submission,train,wording_edited,False
+390,Student Services Concern,services.tryouts,validation,source,False
+392,Scholarship Inquiry,scholarship.eligibility,train,source,False
+393,Entrance Examination,exam.program-exam,train,source,False
+394,Mid-Enrollment Program Change,change.after-enrollment,train,source,False
+395,Tuition Inquiry,tuition.miscellaneous-cost,validation,source,False
+396,Tuition Inquiry,tuition.tuition-estimate,train,wording_edited,False
+397,Tuition Inquiry,tuition.installment-cost,train,source,False
+398,Payment/Fee Concern,payment.payment-channel,train,source,False
+399,Enrollment Schedule,schedule.class-start,train,source,False
+400,Enrollment Schedule,schedule.class-start,train,source,False
+401,Payment/Fee Concern,payment.payment-channel,train,source,False
+402,Student Services Concern,services.id-services,train,source,False
+403,Application Process,application.form-submission,train,source,False
+405,Admission Requirements,admission.document-submission,train,wording_edited,False
+406,Entrance Examination,exam.exam-day-materials,train,source,False
+407,Application Process,application.application-link,train,source,False
+408,Mid-Enrollment Program Change,change.after-enrollment,train,source,False
+409,Admission Requirements,admission.document-submission,train,wording_edited,False
+410,Application Process,application.online-application,train,source,False
+411,Program Inquiry,program.curriculum,train,source,False
+412,Student Services Concern,services.wellness,train,source,False
+413,Payment/Fee Concern,payment.payment-channel,train,source,False
+414,Application Process,application.application-start,train,source,False
+415,Enrollment Schedule,schedule.reservation-window,train,source,False
+416,Admission Requirements,admission.document-submission,train,source,False
+417,Enrollment Schedule,schedule.enrollment-window,train,source,False
+418,Tuition Inquiry,tuition.installment-cost,train,source,False
+419,Transferee Inquiry,transfer.transfer-documents,train,source,False
+420,Institutional USP / Program Comparison,comparison.obe,test,source,False
+421,Treasury Concern,treasury.refund-request,validation,source,False
+422,Tuition Inquiry,tuition.tuition-estimate,train,wording_edited,False
+423,Enrollment Schedule,schedule.enrollment-window,train,source,False
+424,Admission Requirements,admission.document-submission,train,wording_edited,False
+425,Transferee Inquiry,transfer.transfer-availability,test,source,False
+426,Payment/Fee Concern,payment.payment-channel,train,source,False
+427,Transferee Inquiry,transfer.transfer-process,validation,context_added,False
+429,Payment/Fee Concern,payment.payment-channel,train,source,False
+430,Payment/Fee Concern,payment.payment-channel,train,source,False
+431,Payment/Fee Concern,payment.payment-channel,train,source,False
+432,Registrar Concern,registrar.document-turnaround,validation,source,False
+433,Tuition Inquiry,tuition.down-payment,train,wording_edited,False
+435,Admission Requirements,admission.document-submission,train,wording_edited,False
+436,Application Process,application.online-application,train,source,False
+438,Scholarship Inquiry,scholarship.validation,validation,source,False
+439,Scholarship Inquiry,scholarship.application,train,source,False
+441,Admission Requirements,admission.program-checklist,test,source,False
+442,Failed Exam/Retake,failed.retake,validation,source,False
+443,Program Inquiry,program.curriculum,train,source,False
+444,Tuition Inquiry,tuition.tuition-estimate,train,wording_edited,False
+445,Treasury Concern,treasury.refund-request,validation,source,False
+446,Mid-Enrollment Program Change,change.after-enrollment,train,source,False
+448,Admission Requirements,admission.program-checklist,test,source,False
+449,Admission Requirements,admission.document-submission,train,wording_edited,False
+450,Mid-Enrollment Program Change,change.before-classes,validation,source,False
+451,Program Inquiry,program.curriculum,train,source,False
+452,Program Inquiry,program.duration,train,source,False
+453,Tuition Inquiry,tuition.tuition-estimate,train,source,False
+454,Enrollment Schedule,schedule.application-window,train,source,False
+455,Failed Exam/Retake,failed.alternate-program,train,source,False
+457,Tuition Inquiry,tuition.installment-cost,train,source,False
+458,Failed Exam/Retake,failed.alternate-program,train,source,False
+459,Scholarship Inquiry,scholarship.award-amount,test,source,False
+460,Application Process,application.online-application,train,source,False
+461,Tuition Inquiry,tuition.installment-cost,train,source,False
+462,Application Process,application.application-start,train,source,False
+463,Transferee Inquiry,transfer.transfer-documents,train,source,False
+464,Enrollment Schedule,schedule.office-hours,train,source,False
+465,Application Process,application.processing-time,test,source,False
+466,Program Inquiry,program.specializations,test,source,False
+467,Program Inquiry,program.licensure,validation,source,False
+468,Admission Requirements,admission.document-submission,train,wording_edited,False
+469,Tuition Inquiry,tuition.down-payment,train,source,False
+470,Tuition Inquiry,tuition.tuition-estimate,train,source,False
+471,Failed Exam/Retake,failed.next-steps,train,source,False
+472,Enrollment Schedule,schedule.enrollment-window,train,source,False
+473,Admission Requirements,admission.document-submission,train,source,False
+474,Transferee Inquiry,transfer.transfer-process,validation,context_added,False
+475,Scholarship Inquiry,scholarship.eligibility,train,source,False
+476,Failed Exam/Retake,failed.next-steps,train,source,False
+477,Treasury Concern,treasury.proof-submission,train,source,False
+478,Scholarship Inquiry,scholarship.validation,validation,source,False
+479,Treasury Concern,treasury.past-balance,train,source,False
+480,Scholarship Inquiry,scholarship.eligibility,train,source,False
+481,Tuition Inquiry,tuition.tuition-estimate,train,source,False
+482,Failed Exam/Retake,failed.appeal,test,source,False
+483,Admission Requirements,admission.document-submission,train,wording_edited,False
+484,Admission Requirements,admission.document-submission,train,source,False
+485,Failed Exam/Retake,failed.alternate-program,train,source,False
+486,Payment/Fee Concern,payment.payment-channel,train,source,False
+487,Mid-Enrollment Program Change,change.between-programs,test,source,False
+488,Application Process,application.online-application,train,source,False
+489,Payment/Fee Concern,payment.payment-channel,train,source,False
+490,Scholarship Inquiry,scholarship.application,train,source,False
+492,Admission Requirements,admission.document-submission,train,wording_edited,False
+493,Program Inquiry,program.specializations,test,source,False
+494,Payment/Fee Concern,payment.payment-channel,train,source,False
+495,Program Inquiry,program.offerings,train,source,False
+496,Entrance Examination,exam.review-materials,validation,source,False
+497,Payment/Fee Concern,payment.payment-channel,train,source,False
+498,Program Inquiry,program.offerings,train,source,False
+499,Program Inquiry,program.duration,train,source,False
+500,Mid-Enrollment Program Change,change.during-enrollment,train,source,False
+501,Admission Requirements,admission.program-checklist,test,source,False
+502,Mid-Enrollment Program Change,change.after-enrollment,train,source,False
+503,Treasury Concern,treasury.proof-submission,train,source,False
+504,Admission Requirements,admission.document-submission,train,wording_edited,False
+505,Payment/Fee Concern,payment.payment-channel,train,source,False
+506,Admission Requirements,admission.document-submission,train,source,False
+507,Institutional USP / Program Comparison,comparison.internal-program-comparison,test,source,False
+508,Tuition Inquiry,tuition.down-payment,train,source,False
+509,Student Services Concern,services.lost-and-found,train,source,False
+510,Treasury Concern,treasury.proof-submission,train,source,False
+511,Enrollment Schedule,schedule.enrollment-window,train,source,False
+512,Enrollment Schedule,schedule.class-start,train,source,False
+513,Admission Requirements,admission.document-submission,train,wording_edited,False
+514,Scholarship Inquiry,scholarship.availability,train,wording_edited,False
+515,Scholarship Inquiry,scholarship.availability,train,wording_edited,False
+516,Entrance Examination,exam.exam-mode,train,source,False
+517,Tuition Inquiry,tuition.tuition-estimate,train,wording_edited,False
+518,Application Process,application.online-application,train,source,False
+519,Tuition Inquiry,tuition.tuition-estimate,train,source,False
+522,Tuition Inquiry,tuition.down-payment,train,source,False
+523,Application Process,application.form-submission,train,source,False
+524,Enrollment Schedule,schedule.late-enrollment,validation,source,False
+525,Tuition Inquiry,tuition.down-payment,train,source,False
+526,Program Inquiry,program.offerings,train,source,False
+527,Admission Requirements,admission.program-checklist,test,source,False
+529,Institutional USP / Program Comparison,comparison.external-program-comparison,train,source,False
+530,Treasury Concern,treasury.office-hours,train,source,False
+531,Transferee Inquiry,transfer.transfer-availability,test,source,False
+532,Failed Exam/Retake,failed.conditional-admission,train,source,False
+533,Mid-Enrollment Program Change,change.after-payment,train,source,False
+534,Treasury Concern,treasury.receipt,test,source,False
+536,Tuition Inquiry,tuition.tuition-estimate,train,source,False
+537,Application Process,application.application-link,train,source,False
+538,Application Process,application.form-completion,validation,source,False
+539,Payment/Fee Concern,payment.payment-channel,train,source,False
+540,Application Process,application.form-completion,validation,source,False
+541,Enrollment Schedule,schedule.reservation-window,train,source,False
+543,Payment/Fee Concern,payment.payment-channel,train,source,False
+544,Tuition Inquiry,tuition.tuition-estimate,train,source,False
+545,Tuition Inquiry,tuition.estimated-breakdown,test,source,False
+546,Application Process,application.application-start,train,source,False
+547,Treasury Concern,treasury.billing-statement,train,source,False
+548,Application Process,application.form-completion,validation,source,False
+549,Application Process,application.application-start,train,source,False
+550,Scholarship Inquiry,scholarship.availability,train,source,False
+551,Admission Requirements,admission.document-submission,train,source,False
+552,Application Process,application.application-start,train,source,False
+553,Treasury Concern,treasury.billing-statement,train,source,False
+557,Scholarship Inquiry,scholarship.validation,validation,source,False
+558,Payment/Fee Concern,payment.payment-channel,train,source,False
+559,Program Inquiry,program.curriculum,train,source,False
+560,Enrollment Schedule,schedule.reservation-window,train,source,False
+561,Scholarship Inquiry,scholarship.availability,train,source,False
+562,Application Process,application.application-start,train,source,False
+563,Program Inquiry,program.offerings,train,source,False
+564,Program Inquiry,program.duration,train,source,False
+565,Entrance Examination,exam.coverage,train,source,False
+566,Program Inquiry,program.curriculum,train,source,False
+567,Admission Requirements,admission.document-submission,train,source,False
+568,Program Inquiry,program.curriculum,train,source,False
+569,Admission Requirements,admission.document-submission,train,wording_edited,False
+570,Entrance Examination,exam.exam-fee-amount,test,wording_edited,False
+571,Tuition Inquiry,tuition.tuition-estimate,train,source,False
+572,Mid-Enrollment Program Change,change.after-enrollment,train,source,False
+573,Student Services Concern,services.id-services,train,source,False
+574,Payment/Fee Concern,payment.payment-channel,train,source,False
+575,Application Process,application.form-submission,train,source,False
+576,Scholarship Inquiry,scholarship.eligibility,train,source,False
+577,Application Process,application.application-start,train,source,False
+578,Entrance Examination,exam.exam-date,train,source,False
+579,Scholarship Inquiry,scholarship.application,train,source,False
+580,Payment/Fee Concern,payment.payment-reference,test,source,False
+581,Tuition Inquiry,tuition.tuition-estimate,train,source,False
+582,Program Inquiry,program.duration,train,source,False
+583,Program Inquiry,program.licensure,validation,source,False
+584,Payment/Fee Concern,payment.payment-channel,train,source,False
+585,Program Inquiry,program.duration,train,source,False
+586,Admission Requirements,admission.program-checklist,test,source,False
+587,Enrollment Schedule,schedule.class-end-or-calendar,train,source,False
+588,Transferee Inquiry,transfer.transfer-process,validation,context_added,False
+589,Program Inquiry,program.duration,train,source,False
+590,Application Process,application.online-application,train,wording_edited,False
+592,Enrollment Schedule,schedule.enrollment-window,train,source,False
+593,Transferee Inquiry,transfer.transfer-availability,test,source,False
+594,Student Services Concern,services.locker,test,source,False
+595,Payment/Fee Concern,payment.payment-channel,train,source,False
+596,Mid-Enrollment Program Change,change.during-enrollment,train,source,False
+597,Mid-Enrollment Program Change,change.after-enrollment,train,source,False
+599,Application Process,application.online-application,train,source,False
+600,Application Process,application.application-link,train,source,False
+601,Program Inquiry,program.curriculum,train,source,False
+602,General Inquiry,general.unspecified-question,train,source,False
+603,Scholarship Inquiry,scholarship.availability,train,source,False
+604,Enrollment Schedule,schedule.enrollment-window,train,source,False
+605,Transferee Inquiry,transfer.transfer-process,validation,context_added,False
+606,Registrar Concern,registrar.document-request,train,source,False
+607,Tuition Inquiry,tuition.down-payment,train,source,False
+608,Payment/Fee Concern,payment.payment-channel,train,source,False
+609,Admission Requirements,admission.program-checklist,test,source,False
+610,Scholarship Inquiry,scholarship.availability,train,source,False
+611,Scholarship Inquiry,scholarship.availability,train,source,False
+612,Admission Requirements,admission.document-submission,train,wording_edited,False
+613,Student Services Concern,services.wellness,train,source,False
+614,Payment/Fee Concern,payment.payment-channel,train,source,False
+615,Scholarship Inquiry,scholarship.eligibility,train,source,False
+616,Institutional USP / Program Comparison,comparison.external-program-comparison,train,source,False
+617,Program Inquiry,program.offerings,train,source,False
+618,Treasury Concern,treasury.billing-statement,train,source,False
+619,Transferee Inquiry,transfer.transfer-documents,train,source,False
+620,Institutional USP / Program Comparison,comparison.international,train,source,False
+621,Treasury Concern,treasury.past-balance,train,source,False
+622,Institutional USP / Program Comparison,comparison.external-program-comparison,train,source,False
+623,Failed Exam/Retake,failed.alternate-program,train,source,False
+624,Institutional USP / Program Comparison,comparison.external-program-comparison,train,source,False
+625,Payment/Fee Concern,payment.payment-channel,train,source,False
+626,Entrance Examination,exam.exam-date,train,source,False
+627,Transferee Inquiry,transfer.transfer-documents,train,source,False
+628,Student Services Concern,services.wellness,train,source,False
+629,Scholarship Inquiry,scholarship.availability,train,source,False
+630,Enrollment Schedule,schedule.late-enrollment,validation,source,False
+631,Admission Requirements,admission.program-checklist,test,source,False
+632,Tuition Inquiry,tuition.tuition-estimate,train,source,False
+633,Scholarship Inquiry,scholarship.availability,train,source,False
+634,Program Inquiry,program.curriculum,train,source,False
+635,Admission Requirements,admission.document-submission,train,wording_edited,False
+636,Application Process,application.online-application,train,source,False
+637,Admission Requirements,admission.document-submission,train,wording_edited,False
+638,Application Process,application.online-application,train,source,False
+639,Payment/Fee Concern,payment.payment-channel,train,source,False
+640,Admission Requirements,admission.document-submission,train,wording_edited,False
+641,Failed Exam/Retake,failed.next-steps,train,source,False
+642,Institutional USP / Program Comparison,comparison.external-program-comparison,train,source,False
+643,Application Process,application.channel-choice,test,source,False
+644,Application Process,application.application-start,train,source,False
+645,Tuition Inquiry,tuition.down-payment,train,source,False
+646,Payment/Fee Concern,payment.payment-channel,train,source,False
+647,Tuition Inquiry,tuition.tuition-estimate,train,source,False
+648,Entrance Examination,exam.program-exam,train,source,False
+649,Scholarship Inquiry,scholarship.eligibility,train,source,False
+650,Application Process,application.application-link,train,source,False
+651,Tuition Inquiry,tuition.down-payment,train,wording_edited,False
+652,Treasury Concern,treasury.discount-on-bill,train,source,False
+653,Failed Exam/Retake,failed.conditional-admission,train,source,False
+654,Transferee Inquiry,transfer.credit-evaluation,train,source,False
+655,Application Process,application.application-start,train,source,False
+656,Transferee Inquiry,transfer.transfer-documents,train,source,False
+659,Scholarship Inquiry,scholarship.availability,train,source,False
+660,General Inquiry,general.greeting,validation,wording_edited,False
+661,Enrollment Schedule,schedule.registration-window,test,source,False
+662,Payment/Fee Concern,payment.payment-channel,train,source,False
+663,Admission Requirements,admission.document-submission,train,wording_edited,False
+664,Registrar Concern,registrar.document-turnaround,validation,source,False
+665,Entrance Examination,exam.program-exam,train,source,False
+667,Scholarship Inquiry,scholarship.availability,train,wording_edited,False
+669,Application Process,application.application-start,train,source,False
+670,Tuition Inquiry,tuition.installment-cost,train,source,False
+671,Transferee Inquiry,transfer.credit-evaluation,train,source,False
+672,Application Process,application.walk-in,train,source,False
+674,Tuition Inquiry,tuition.miscellaneous-cost,validation,source,False
+675,Program Inquiry,program.offerings,train,source,False
+676,Mid-Enrollment Program Change,change.after-enrollment,train,source,False
+677,Transferee Inquiry,transfer.transfer-documents,train,source,False
+678,Mid-Enrollment Program Change,change.after-payment,train,source,False
+679,Tuition Inquiry,tuition.tuition-estimate,train,source,False
+680,General Inquiry,general.help-request,test,source,False
+681,Student Services Concern,services.wellness,train,source,False
+682,Scholarship Inquiry,scholarship.eligibility,train,source,False
+683,Institutional USP / Program Comparison,comparison.external-program-comparison,train,source,False
+684,Mid-Enrollment Program Change,change.after-enrollment,train,source,False
+685,Tuition Inquiry,tuition.tuition-estimate,train,wording_edited,False
+686,Scholarship Inquiry,scholarship.eligibility,train,source,False
+688,Transferee Inquiry,transfer.transfer-availability,test,source,False
+689,Enrollment Schedule,schedule.late-enrollment,validation,source,False
+690,Institutional USP / Program Comparison,comparison.external-program-comparison,train,source,False
+691,Application Process,application.application-start,train,source,False
+692,Application Process,application.application-start,train,source,False
+693,Mid-Enrollment Program Change,change.during-enrollment,train,source,False
+694,Tuition Inquiry,tuition.down-payment,train,source,False
+695,Enrollment Schedule,schedule.application-window,train,source,False
+696,Mid-Enrollment Program Change,change.after-enrollment,train,source,False
+697,Enrollment Schedule,schedule.enrollment-window,train,source,False
+698,Program Inquiry,program.class-format,train,source,False
+699,Application Process,application.application-link,train,source,False
+700,Registrar Concern,registrar.document-request,train,source,False
+701,Scholarship Inquiry,scholarship.deadline,test,source,False
+703,Enrollment Schedule,schedule.class-start,train,source,False
+704,Tuition Inquiry,tuition.tuition-estimate,train,source,False
+705,Program Inquiry,program.offerings,train,source,False
+706,Admission Requirements,admission.document-submission,train,wording_edited,False
+707,Failed Exam/Retake,failed.next-steps,train,source,False
+708,Admission Requirements,admission.document-submission,train,wording_edited,False
+709,Admission Requirements,admission.document-submission,train,wording_edited,False
+711,Tuition Inquiry,tuition.tuition-estimate,train,source,False
+713,Tuition Inquiry,tuition.tuition-estimate,train,source,False
+714,Tuition Inquiry,tuition.installment-cost,train,source,False
+716,Scholarship Inquiry,scholarship.status,test,source,False
+719,Scholarship Inquiry,scholarship.availability,train,source,False
+720,Mid-Enrollment Program Change,change.after-enrollment,train,source,False
+721,Failed Exam/Retake,failed.alternate-program,train,source,False
+722,Transferee Inquiry,transfer.transfer-documents,train,source,False
+724,Treasury Concern,treasury.clearance,train,source,False
+725,Transferee Inquiry,transfer.credit-evaluation,train,source,False
+726,Tuition Inquiry,tuition.tuition-estimate,train,wording_edited,False
+727,Entrance Examination,exam.program-exam,train,source,False
+728,Treasury Concern,treasury.receipt,test,source,False
+729,Enrollment Schedule,schedule.enrollment-window,train,source,False
+730,Student Services Concern,services.tryouts,validation,source,False
+731,Treasury Concern,treasury.billing-statement,train,source,False
+732,Student Services Concern,services.extracurricular,train,source,False
+733,Admission Requirements,admission.document-submission,train,wording_edited,False
+734,Program Inquiry,program.curriculum,train,source,False
+735,Tuition Inquiry,tuition.tuition-estimate,train,source,False
+736,Failed Exam/Retake,failed.retake,validation,source,False
+737,Mid-Enrollment Program Change,change.after-enrollment,train,source,False
+738,Enrollment Schedule,schedule.application-window,train,source,False
+739,Failed Exam/Retake,failed.next-steps,train,source,False
+740,Registrar Concern,registrar.document-request,train,source,False
+741,Tuition Inquiry,tuition.estimated-breakdown,test,source,False
+743,Institutional USP / Program Comparison,comparison.external-program-comparison,train,source,False
+744,Scholarship Inquiry,scholarship.availability,train,wording_edited,False
+745,Tuition Inquiry,tuition.tuition-estimate,train,source,False
+746,Payment/Fee Concern,payment.payment-channel,train,source,False
+747,Program Inquiry,program.licensure,validation,source,False
+748,Enrollment Schedule,schedule.class-end-or-calendar,train,wording_edited,False
+749,Tuition Inquiry,tuition.installment-cost,train,source,False
+750,Tuition Inquiry,tuition.down-payment,train,wording_edited,False
+751,Admission Requirements,admission.document-submission,train,wording_edited,False
+752,Transferee Inquiry,transfer.transfer-documents,train,source,False
+753,Scholarship Inquiry,scholarship.eligibility,train,source,False
+754,Scholarship Inquiry,scholarship.eligibility,train,source,False
+755,Tuition Inquiry,tuition.tuition-estimate,train,wording_edited,False
+756,Tuition Inquiry,tuition.tuition-estimate,train,source,False
+757,Tuition Inquiry,tuition.tuition-estimate,train,source,False
+758,Entrance Examination,exam.program-exam,train,source,False
+759,Scholarship Inquiry,scholarship.eligibility,train,source,False
+760,Tuition Inquiry,tuition.tuition-estimate,train,source,False
+761,Tuition Inquiry,tuition.tuition-estimate,train,source,False
+763,Payment/Fee Concern,payment.payment-channel,train,source,False
+764,General Inquiry,general.unspecified-question,train,wording_edited,False
+765,Payment/Fee Concern,payment.payment-channel,train,source,False
+766,Failed Exam/Retake,failed.conditional-admission,train,source,False
+767,Tuition Inquiry,tuition.tuition-estimate,train,source,False
+769,Tuition Inquiry,tuition.tuition-estimate,train,source,False
+770,Payment/Fee Concern,payment.payment-channel,train,source,False
+771,Tuition Inquiry,tuition.tuition-estimate,train,wording_edited,False
+772,Entrance Examination,exam.venue,train,wording_edited,False
+773,Transferee Inquiry,transfer.credit-evaluation,train,source,False
+774,Payment/Fee Concern,payment.payment-channel,train,source,False
+775,Enrollment Schedule,schedule.enrollment-window,train,source,False
+777,Mid-Enrollment Program Change,change.payment-carryover,train,source,False
+778,Program Inquiry,program.duration,train,source,False
+779,Program Inquiry,program.duration,train,source,False
+780,Scholarship Inquiry,scholarship.application,train,source,False
+781,Registrar Concern,registrar.document-cost,test,source,False
+782,Registrar Concern,registrar.document-request,train,source,False
+783,Payment/Fee Concern,payment.payment-channel,train,source,False
+785,Application Process,application.form-completion,validation,source,False
+786,Scholarship Inquiry,scholarship.availability,train,source,False
+787,Transferee Inquiry,transfer.transfer-availability,test,source,False
+788,Payment/Fee Concern,payment.payment-channel,train,source,False
+789,Tuition Inquiry,tuition.tuition-estimate,train,source,False
+790,General Inquiry,general.bot-identity,train,source,False
+791,Scholarship Inquiry,scholarship.eligibility,train,source,False
+792,Transferee Inquiry,transfer.transfer-availability,test,source,False
+793,Tuition Inquiry,tuition.estimated-breakdown,test,source,False
+794,Registrar Concern,registrar.document-request,train,source,False
+795,Enrollment Schedule,schedule.class-start,train,source,False
+797,Enrollment Schedule,schedule.class-start,train,source,False
+798,Program Inquiry,program.duration,train,source,False
+799,Program Inquiry,program.curriculum,train,source,False
+800,Enrollment Schedule,schedule.enrollment-window,train,source,False
+801,Program Inquiry,program.curriculum,train,source,False
+802,Transferee Inquiry,transfer.transfer-documents,train,source,False
+804,Admission Requirements,admission.document-submission,train,wording_edited,False
+805,Scholarship Inquiry,scholarship.availability,train,source,False
+806,Admission Requirements,admission.document-submission,train,source,False
+807,Payment/Fee Concern,payment.payment-channel,train,source,False
+808,Tuition Inquiry,tuition.installment-cost,train,source,False
+809,Transferee Inquiry,transfer.transfer-process,validation,context_added,False
+810,Mid-Enrollment Program Change,change.after-enrollment,train,source,False
+811,Scholarship Inquiry,scholarship.validation,validation,source,False
+812,Scholarship Inquiry,scholarship.eligibility,train,source,False
+813,Failed Exam/Retake,failed.alternate-program,train,source,False
+814,Treasury Concern,treasury.billing-statement,train,source,False
+815,Admission Requirements,admission.program-checklist,test,source,False
+816,Program Inquiry,program.licensure,validation,source,False
+817,Payment/Fee Concern,payment.payment-channel,train,source,False
+818,Tuition Inquiry,tuition.tuition-estimate,train,source,False
+819,Registrar Concern,registrar.document-cost,test,source,False
+821,Student Services Concern,services.id-services,train,source,False
+822,Payment/Fee Concern,payment.payment-channel,train,source,False
+823,Tuition Inquiry,tuition.down-payment,train,source,False
+824,Application Process,application.online-application,train,source,False
+825,Transferee Inquiry,transfer.transfer-process,validation,context_added,False
+826,Enrollment Schedule,schedule.enrollment-window,train,source,False
+827,Failed Exam/Retake,failed.conditional-admission,train,source,False
+829,Payment/Fee Concern,payment.payment-channel,train,source,False
+830,Failed Exam/Retake,failed.appeal,test,source,False
+831,Enrollment Schedule,schedule.application-window,train,source,False
+832,Application Process,application.form-submission,train,source,False
+833,General Inquiry,general.unspecified-question,train,source,False
+835,Admission Requirements,admission.document-submission,train,source,False
+836,Entrance Examination,exam.program-exam,train,source,False
+837,Transferee Inquiry,transfer.transfer-documents,train,source,False
+839,Mid-Enrollment Program Change,change.between-programs,test,source,False
+841,Transferee Inquiry,transfer.transfer-availability,test,source,False
+842,Payment/Fee Concern,payment.payment-channel,train,source,False
+843,Admission Requirements,admission.document-submission,train,source,False
+844,Program Inquiry,program.curriculum,train,source,False
+845,Tuition Inquiry,tuition.tuition-estimate,train,source,False
+846,Registrar Concern,registrar.document-request,train,source,False
+848,Admission Requirements,admission.document-submission,train,wording_edited,False
+849,Payment/Fee Concern,payment.payment-channel,train,source,False
+850,Payment/Fee Concern,payment.payment-channel,train,source,False
+851,Institutional USP / Program Comparison,comparison.external-program-comparison,train,source,False
+852,Transferee Inquiry,transfer.transfer-documents,train,source,False
+853,Payment/Fee Concern,payment.payment-channel,train,source,False
+855,Institutional USP / Program Comparison,comparison.asu-partnership,train,source,False
+856,Tuition Inquiry,tuition.installment-cost,train,source,False
+857,Registrar Concern,registrar.document-request,train,source,False
+858,Application Process,application.online-application,train,source,False
+859,Tuition Inquiry,tuition.miscellaneous-cost,validation,source,False
+860,Enrollment Schedule,schedule.class-start,train,source,False
+861,Scholarship Inquiry,scholarship.eligibility,train,source,False
+862,Application Process,application.online-application,train,source,False
+863,Tuition Inquiry,tuition.estimated-breakdown,test,source,False
+864,Tuition Inquiry,tuition.tuition-estimate,train,source,False
+865,Transferee Inquiry,transfer.transfer-availability,test,source,False
+866,Admission Requirements,admission.document-submission,train,source,False
+867,Admission Requirements,admission.document-submission,train,wording_edited,False
+868,Transferee Inquiry,transfer.transfer-documents,train,source,False
+869,Tuition Inquiry,tuition.estimated-breakdown,test,source,False
+870,Program Inquiry,program.curriculum,train,source,False
+871,Payment/Fee Concern,payment.payment-channel,train,source,False
+872,Treasury Concern,treasury.proof-submission,train,source,False
+873,Application Process,application.application-start,train,source,False
+874,Transferee Inquiry,transfer.transfer-documents,train,source,False
+875,Failed Exam/Retake,failed.alternate-program,train,source,False
+876,Payment/Fee Concern,payment.payment-channel,train,source,False
+880,Admission Requirements,admission.document-submission,train,wording_edited,False
+881,Mid-Enrollment Program Change,change.after-enrollment,train,source,False
+882,Program Inquiry,program.offerings,train,source,False
+883,Mid-Enrollment Program Change,change.before-classes,validation,source,False
+884,Program Inquiry,program.specializations,test,source,False
+885,Application Process,application.walk-in,train,source,False
+886,General Inquiry,general.greeting,validation,wording_edited,False
+888,Mid-Enrollment Program Change,change.between-programs,test,source,False
+889,Scholarship Inquiry,scholarship.availability,train,source,False
+890,Payment/Fee Concern,payment.payment-channel,train,source,False
+891,Entrance Examination,exam.program-exam,train,source,False
+892,Institutional USP / Program Comparison,comparison.employability,validation,source,False
+893,Mid-Enrollment Program Change,change.after-enrollment,train,source,False
+894,Admission Requirements,admission.document-submission,train,source,False
+897,Scholarship Inquiry,scholarship.availability,train,source,False
+898,Admission Requirements,admission.document-submission,train,source,False
+899,Scholarship Inquiry,scholarship.application,train,source,False
+901,Payment/Fee Concern,payment.payment-channel,train,source,False
+902,Enrollment Schedule,schedule.class-start,train,source,False
+903,Tuition Inquiry,tuition.tuition-estimate,train,source,False
+904,Scholarship Inquiry,scholarship.eligibility,train,source,False
+906,Registrar Concern,registrar.document-cost,test,source,False
+908,Application Process,application.channel-choice,test,wording_edited,False
+909,Admission Requirements,admission.document-submission,train,wording_edited,False
+910,Payment/Fee Concern,payment.payment-channel,train,source,False
+911,Payment/Fee Concern,payment.payment-channel,train,source,False
+912,Failed Exam/Retake,failed.next-steps,train,source,False
+913,Tuition Inquiry,tuition.installment-cost,train,source,False
+914,Payment/Fee Concern,payment.payment-channel,train,source,False
+915,Scholarship Inquiry,scholarship.availability,train,source,False
+916,Payment/Fee Concern,payment.payment-channel,train,source,False
+917,Program Inquiry,program.curriculum,train,source,False
+918,Mid-Enrollment Program Change,change.during-enrollment,train,source,False
+919,Application Process,application.channel-choice,test,wording_edited,False
+921,Transferee Inquiry,transfer.transfer-process,validation,context_added,False
+922,Application Process,application.online-application,train,wording_edited,False
+923,Failed Exam/Retake,failed.alternate-program,train,source,False
+924,Failed Exam/Retake,failed.alternate-program,train,source,False
+925,Payment/Fee Concern,payment.payment-channel,train,source,False
+926,Treasury Concern,treasury.past-balance,train,source,False
+927,Payment/Fee Concern,payment.payment-channel,train,source,False
+928,Institutional USP / Program Comparison,comparison.external-program-comparison,train,source,False
+929,Application Process,application.application-start,train,source,False
+930,Failed Exam/Retake,failed.appeal,test,source,False
+933,Tuition Inquiry,tuition.tuition-estimate,train,wording_edited,False
+934,Entrance Examination,exam.program-exam,train,source,False
+936,Enrollment Schedule,schedule.class-start,train,source,False
+937,Scholarship Inquiry,scholarship.availability,train,source,False
+938,Program Inquiry,program.curriculum,train,source,False
+940,Registrar Concern,registrar.document-request,train,source,False
+941,Institutional USP / Program Comparison,comparison.employability,validation,source,False
+942,Transferee Inquiry,transfer.transfer-documents,train,source,False
+943,Program Inquiry,program.curriculum,train,source,False
+944,Payment/Fee Concern,payment.payment-channel,train,source,False
+945,Tuition Inquiry,tuition.tuition-estimate,train,source,False
+946,Mid-Enrollment Program Change,change.after-enrollment,train,source,False
+947,Application Process,application.application-start,train,source,False
+948,Entrance Examination,exam.program-exam,train,source,False
+949,Mid-Enrollment Program Change,change.after-enrollment,train,source,False
+950,Tuition Inquiry,tuition.tuition-estimate,train,source,False
+951,Application Process,application.walk-in,train,wording_edited,False
+952,Program Inquiry,program.licensure,validation,source,False
+953,Transferee Inquiry,transfer.transfer-documents,train,source,False
+954,Scholarship Inquiry,scholarship.availability,train,source,False
+955,Application Process,application.channel-choice,test,wording_edited,False
+957,Tuition Inquiry,tuition.tuition-estimate,train,source,False
+958,Tuition Inquiry,tuition.tuition-estimate,train,source,False
+959,Program Inquiry,program.curriculum,train,source,False
+961,Mid-Enrollment Program Change,change.after-enrollment,train,source,False
+962,Tuition Inquiry,tuition.miscellaneous-cost,validation,source,False
+963,Payment/Fee Concern,payment.payment-channel,train,source,False
+964,Transferee Inquiry,transfer.transfer-availability,test,source,False
+965,Entrance Examination,exam.exam-fee-amount,test,source,False
+966,Scholarship Inquiry,scholarship.validation,validation,source,False
+967,Transferee Inquiry,transfer.transfer-process,validation,context_added,False
+968,Registrar Concern,registrar.office-location,train,source,False
+969,Failed Exam/Retake,failed.alternate-program,train,source,False
+970,Admission Requirements,admission.document-submission,train,wording_edited,False
+972,Scholarship Inquiry,scholarship.eligibility,train,source,False
+973,Payment/Fee Concern,payment.payment-channel,train,source,False
+974,Scholarship Inquiry,scholarship.availability,train,source,False
+975,Entrance Examination,exam.exam-day-materials,train,source,False
+976,Student Services Concern,services.extracurricular,train,source,False
+977,Mid-Enrollment Program Change,change.after-enrollment,train,source,False
+978,Payment/Fee Concern,payment.payment-channel,train,source,False
+980,Treasury Concern,treasury.discount-on-bill,train,source,False
+981,Institutional USP / Program Comparison,comparison.employability,validation,source,False
+982,Transferee Inquiry,transfer.transfer-documents,train,source,False
+983,Treasury Concern,treasury.office-hours,train,source,False
+984,Application Process,application.form-submission,train,source,False
+986,Application Process,application.form-completion,validation,source,False
+987,Admission Requirements,admission.document-submission,train,wording_edited,False
+988,Tuition Inquiry,tuition.tuition-estimate,train,source,False
+989,Application Process,application.application-link,train,source,False
+990,Application Process,application.application-link,train,source,False
+991,Institutional USP / Program Comparison,comparison.external-program-comparison,train,source,False
+992,Scholarship Inquiry,scholarship.availability,train,source,False
+993,Transferee Inquiry,transfer.transfer-process,validation,context_added,False
+994,Enrollment Schedule,schedule.class-start,train,source,False
+995,Admission Requirements,admission.document-submission,train,source,False
+996,Application Process,application.status,test,source,False
+998,Enrollment Schedule,schedule.late-enrollment,validation,source,False
+999,Transferee Inquiry,transfer.transfer-documents,train,source,False
+1000,Tuition Inquiry,tuition.estimated-breakdown,test,source,False
+1001,Registrar Concern,registrar.document-request,train,source,False
+1002,Program Inquiry,program.curriculum,train,source,False
+1003,Program Inquiry,program.curriculum,train,source,False
+1006,Scholarship Inquiry,scholarship.availability,train,source,False
+1007,Admission Requirements,admission.document-submission,train,wording_edited,False
+1008,Application Process,application.application-link,train,source,False
+1010,Treasury Concern,treasury.billing-statement,train,source,False
+1011,Tuition Inquiry,tuition.miscellaneous-cost,validation,source,False
+1012,Student Services Concern,services.extracurricular,train,source,False
+1014,Student Services Concern,services.locker,test,source,False
+1015,Scholarship Inquiry,scholarship.availability,train,source,False
+1016,Transferee Inquiry,transfer.transfer-process,validation,context_added,False
+1018,Tuition Inquiry,tuition.miscellaneous-cost,validation,source,False
+1019,Tuition Inquiry,tuition.tuition-estimate,train,wording_edited,False
+1020,Mid-Enrollment Program Change,change.during-enrollment,train,source,False
+1022,Entrance Examination,exam.program-exam,train,source,False
+1023,Registrar Concern,registrar.document-request,train,source,False
+1024,Payment/Fee Concern,payment.payment-channel,train,source,False
+1025,Scholarship Inquiry,scholarship.eligibility,train,source,False
+1026,Application Process,application.application-link,train,source,False
+1027,Payment/Fee Concern,payment.payment-channel,train,source,False
+1029,Admission Requirements,admission.document-submission,train,source,False
+1030,Enrollment Schedule,schedule.class-start,train,source,False
+1031,Transferee Inquiry,transfer.transfer-documents,train,source,False
+1032,Institutional USP / Program Comparison,comparison.external-program-comparison,train,source,False
+1033,Failed Exam/Retake,failed.conditional-admission,train,source,False
+1034,Tuition Inquiry,tuition.down-payment,train,wording_edited,False
+1035,Program Inquiry,program.specializations,test,source,False
+1037,Admission Requirements,admission.program-checklist,test,source,False
+1038,Mid-Enrollment Program Change,change.after-enrollment,train,source,False
+1039,Registrar Concern,registrar.record-correction,train,source,False
+1041,Enrollment Schedule,schedule.class-end-or-calendar,train,source,False
+1042,Transferee Inquiry,transfer.transfer-documents,train,source,False
+1044,Program Inquiry,program.curriculum,train,source,False
+1045,Payment/Fee Concern,payment.payment-channel,train,source,False
+1046,Mid-Enrollment Program Change,change.after-payment,train,source,False
+1047,Enrollment Schedule,schedule.registration-window,test,source,False
+1048,Student Services Concern,services.lost-and-found,train,source,False
+1049,Tuition Inquiry,tuition.down-payment,train,source,False
+1050,Application Process,application.form-submission,train,source,False
+1051,Program Inquiry,program.specializations,test,source,False
+1052,Transferee Inquiry,transfer.transfer-assessment,train,source,False
+1053,Admission Requirements,admission.document-submission,train,wording_edited,False
+1054,Student Services Concern,services.extracurricular,train,source,False
+1055,Failed Exam/Retake,failed.retake,validation,source,False
+1056,Tuition Inquiry,tuition.tuition-estimate,train,source,False
+1057,Admission Requirements,admission.document-submission,train,wording_edited,False
+1058,Program Inquiry,program.licensure,validation,source,False
+1059,Application Process,application.walk-in,train,source,False
+1060,Transferee Inquiry,transfer.transfer-documents,train,source,False
+1061,Payment/Fee Concern,payment.payment-channel,train,source,False
+1062,Application Process,application.online-application,train,wording_edited,False
+1063,Enrollment Schedule,schedule.enrollment-window,train,source,False
+1064,Program Inquiry,program.licensure,validation,source,False
+1065,Tuition Inquiry,tuition.tuition-estimate,train,source,False
+1066,Scholarship Inquiry,scholarship.availability,train,wording_edited,False
+1067,Application Process,application.application-link,train,source,False
+1068,Entrance Examination,exam.exam-day-materials,train,wording_edited,False
+1069,Program Inquiry,program.licensure,validation,source,False
+1070,Transferee Inquiry,transfer.transfer-availability,test,source,False
+1072,Program Inquiry,program.specializations,test,source,False
+1073,Tuition Inquiry,tuition.installment-cost,train,wording_edited,False
+1075,Scholarship Inquiry,scholarship.application,train,source,False
+1076,Application Process,application.walk-in,train,source,False
+1077,Application Process,application.form-submission,train,source,False
+1078,Application Process,application.form-completion,validation,source,False
+1079,Application Process,application.walk-in,train,source,False
+1081,Application Process,application.online-application,train,source,False
+1082,Application Process,application.online-application,train,source,False
+1083,Transferee Inquiry,transfer.transfer-documents,train,source,False
+1084,Program Inquiry,program.duration,train,source,False
+1085,Enrollment Schedule,schedule.class-start,train,source,False
+1086,Payment/Fee Concern,payment.payment-channel,train,source,False
+1087,Tuition Inquiry,tuition.tuition-estimate,train,source,False
+1088,Payment/Fee Concern,payment.payment-channel,train,source,False
+1089,Entrance Examination,exam.venue,train,source,False
+1090,Treasury Concern,treasury.billing-contact,train,source,False
+1091,Scholarship Inquiry,scholarship.application,train,source,False
+1092,Program Inquiry,program.licensure,validation,source,False
+1093,Application Process,application.form-completion,validation,source,False
+1095,Payment/Fee Concern,payment.payment-channel,train,source,False
+1097,Payment/Fee Concern,payment.payment-channel,train,source,False
+1098,Transferee Inquiry,transfer.credit-evaluation,train,source,False
+1100,Payment/Fee Concern,payment.payment-channel,train,source,False
+1101,Enrollment Schedule,schedule.enrollment-window,train,source,False
+1102,Enrollment Schedule,schedule.registration-window,test,source,False
+1103,Mid-Enrollment Program Change,change.after-enrollment,train,source,False
+1104,Payment/Fee Concern,payment.payment-channel,train,source,False
+1106,Scholarship Inquiry,scholarship.application,train,source,False
+1107,Tuition Inquiry,tuition.tuition-estimate,train,source,False
+1108,Tuition Inquiry,tuition.estimated-breakdown,test,source,False
+1109,Application Process,application.application-link,train,source,False
+1110,Program Inquiry,program.specializations,test,source,False
+1111,Tuition Inquiry,tuition.tuition-estimate,train,source,False
+1112,Transferee Inquiry,transfer.transfer-process,validation,context_added,False
+1113,Transferee Inquiry,transfer.transfer-documents,train,source,False
+1114,Enrollment Schedule,schedule.enrollment-window,train,source,False
+1115,Registrar Concern,registrar.document-cost,test,source,False
+1117,Payment/Fee Concern,payment.payment-channel,train,source,False
+1118,Failed Exam/Retake,failed.next-steps,train,source,False
+1119,Program Inquiry,program.curriculum,train,source,False
+1120,Tuition Inquiry,tuition.tuition-estimate,train,wording_edited,False
+1122,Scholarship Inquiry,scholarship.eligibility,train,source,False
+1123,Application Process,application.online-application,train,wording_edited,False
+1124,Treasury Concern,treasury.office-hours,train,source,False
+1125,Application Process,application.online-application,train,wording_edited,False
+1126,Admission Requirements,admission.program-checklist,test,source,False
+1128,Application Process,application.online-application,train,source,False
+1133,Failed Exam/Retake,failed.retake,validation,source,False
+1136,Institutional USP / Program Comparison,comparison.institutional-advantages,train,source,False
+1137,Application Process,application.application-link,train,source,False
+1138,Tuition Inquiry,tuition.tuition-estimate,train,source,False
+1139,Entrance Examination,exam.coverage,train,wording_edited,False
+1140,Transferee Inquiry,transfer.transfer-documents,train,source,False
+1141,Program Inquiry,program.specializations,test,source,False
+1142,General Inquiry,general.help-request,test,wording_edited,False
+1144,Registrar Concern,registrar.document-request,train,source,False
+1147,Student Services Concern,services.wellness,train,source,False
+1148,Treasury Concern,treasury.refund-request,validation,source,False
+1149,Mid-Enrollment Program Change,change.between-programs,test,source,False
+1150,Enrollment Schedule,schedule.class-start,train,source,False
+1151,Entrance Examination,exam.room-assignment,train,wording_edited,False
+1152,Tuition Inquiry,tuition.tuition-estimate,train,source,False
+1153,Institutional USP / Program Comparison,comparison.external-program-comparison,train,source,False
+1154,Program Inquiry,program.curriculum,train,source,False
+1155,Transferee Inquiry,transfer.credit-evaluation,train,source,False
+1156,Student Services Concern,services.id-services,train,source,False
+1158,Enrollment Schedule,schedule.enrollment-window,train,source,False
+1159,Program Inquiry,program.curriculum,train,source,False
+1160,Scholarship Inquiry,scholarship.availability,train,source,False
+1161,Scholarship Inquiry,scholarship.eligibility,train,source,False
+1162,Registrar Concern,registrar.document-turnaround,validation,source,False
+1164,Payment/Fee Concern,payment.payment-channel,train,source,False
+1165,Scholarship Inquiry,scholarship.application,train,source,False
+1166,Enrollment Schedule,schedule.reservation-window,train,source,False
+1167,Payment/Fee Concern,payment.payment-channel,train,source,False
+1168,Scholarship Inquiry,scholarship.availability,train,wording_edited,False
+1169,Payment/Fee Concern,payment.payment-channel,train,source,False
+1170,Tuition Inquiry,tuition.miscellaneous-cost,validation,source,False
+1171,Payment/Fee Concern,payment.payment-channel,train,source,False
+1172,Application Process,application.form-completion,validation,source,False
+1173,Entrance Examination,exam.coverage,train,source,False
+1174,Payment/Fee Concern,payment.payment-channel,train,source,False
+1175,Tuition Inquiry,tuition.miscellaneous-cost,validation,source,False
+1176,Institutional USP / Program Comparison,comparison.asu-partnership,train,source,False
+1177,Entrance Examination,exam.exam-fee-amount,test,wording_edited,False
+1178,Entrance Examination,exam.program-exam,train,source,False
+1179,Institutional USP / Program Comparison,comparison.asu-partnership,train,source,False
+1180,Tuition Inquiry,tuition.tuition-estimate,train,source,False
+1181,Entrance Examination,exam.exam-fee-amount,test,source,False
+1183,Tuition Inquiry,tuition.installment-cost,train,source,False
+1184,Institutional USP / Program Comparison,comparison.international,train,source,False
+1186,Scholarship Inquiry,scholarship.eligibility,train,source,False
+1187,Payment/Fee Concern,payment.payment-channel,train,source,False
+1188,Payment/Fee Concern,payment.payment-channel,train,source,False
+1189,Institutional USP / Program Comparison,comparison.international,train,source,False
+1190,Transferee Inquiry,transfer.transfer-availability,test,source,False
+1192,Tuition Inquiry,tuition.tuition-estimate,train,source,False
+1193,Mid-Enrollment Program Change,change.before-classes,validation,source,False
+1194,Enrollment Schedule,schedule.class-end-or-calendar,train,source,False
+1195,Entrance Examination,exam.results,train,source,False
+1196,Tuition Inquiry,tuition.down-payment,train,source,False
+1197,Tuition Inquiry,tuition.miscellaneous-cost,validation,source,False
+1198,Registrar Concern,registrar.document-cost,test,source,False
+1199,Entrance Examination,exam.exam-day-materials,train,wording_edited,False
+1200,Application Process,application.application-start,train,source,False
+1201,Failed Exam/Retake,failed.conditional-admission,train,source,False
+1202,Admission Requirements,admission.document-submission,train,source,False
+1203,Registrar Concern,registrar.document-turnaround,validation,source,False
+1204,Institutional USP / Program Comparison,comparison.external-program-comparison,train,source,False
+1205,Tuition Inquiry,tuition.tuition-estimate,train,source,False
+1206,Payment/Fee Concern,payment.payment-channel,train,source,False
+1207,Payment/Fee Concern,payment.payment-channel,train,source,False
+1208,Transferee Inquiry,transfer.credit-evaluation,train,source,False
+1210,Program Inquiry,program.curriculum,train,source,False
+1211,Treasury Concern,treasury.receipt,test,source,False
+1212,Tuition Inquiry,tuition.miscellaneous-cost,validation,source,False
+1213,Admission Requirements,admission.document-submission,train,source,False
+1214,Scholarship Inquiry,scholarship.eligibility,train,source,False
+1216,Institutional USP / Program Comparison,comparison.institutional-advantages,train,source,False
+1217,Admission Requirements,admission.document-submission,train,wording_edited,False
+1218,Scholarship Inquiry,scholarship.validation,validation,source,False
+1219,Failed Exam/Retake,failed.alternate-program,train,source,False
+1220,Tuition Inquiry,tuition.tuition-estimate,train,source,False
+1221,Payment/Fee Concern,payment.payment-channel,train,source,False
+1222,Admission Requirements,admission.program-checklist,test,source,False
+1223,Scholarship Inquiry,scholarship.availability,train,source,False
+1224,Treasury Concern,treasury.office-hours,train,source,False
+1225,Transferee Inquiry,transfer.credit-evaluation,train,source,False
+1226,Institutional USP / Program Comparison,comparison.institutional-advantages,train,source,False
+1227,Treasury Concern,treasury.receipt,test,source,False
+1228,Failed Exam/Retake,failed.retake,validation,source,False
+1230,Transferee Inquiry,transfer.credit-evaluation,train,source,False
+1231,Tuition Inquiry,tuition.tuition-estimate,train,source,False
+1232,Student Services Concern,services.id-services,train,source,False
+1233,Registrar Concern,registrar.document-request,train,source,False
+1234,Tuition Inquiry,tuition.tuition-estimate,train,source,False
+1235,Tuition Inquiry,tuition.tuition-estimate,train,source,False
+1236,Transferee Inquiry,transfer.transfer-documents,train,source,False
+1237,Tuition Inquiry,tuition.tuition-estimate,train,source,False
+1238,Payment/Fee Concern,payment.payment-channel,train,source,False
+1239,Application Process,application.online-application,train,wording_edited,False
+1240,Mid-Enrollment Program Change,change.after-enrollment,train,source,False
+1241,Scholarship Inquiry,scholarship.availability,train,source,False
+1242,Payment/Fee Concern,payment.payment-channel,train,source,False
+1243,Transferee Inquiry,transfer.transfer-process,validation,context_added,False
+1244,Enrollment Schedule,schedule.late-enrollment,validation,source,False
+1245,Scholarship Inquiry,scholarship.availability,train,source,False
+1246,Scholarship Inquiry,scholarship.availability,train,source,False
+1247,Transferee Inquiry,transfer.credit-evaluation,train,source,False
+1248,Tuition Inquiry,tuition.tuition-estimate,train,source,False
+1250,Registrar Concern,registrar.document-request,train,source,False
+1251,Registrar Concern,registrar.document-turnaround,validation,source,False
+1252,Payment/Fee Concern,payment.refund-policy,test,source,False
+1253,Scholarship Inquiry,scholarship.availability,train,wording_edited,False
+1254,Treasury Concern,treasury.past-balance,train,source,False
+1256,Failed Exam/Retake,failed.alternate-program,train,source,False
+1258,Scholarship Inquiry,scholarship.validation,validation,source,False
+1259,Payment/Fee Concern,payment.payment-channel,train,source,False
+1260,Payment/Fee Concern,payment.payment-channel,train,source,False
+1261,Application Process,application.walk-in,train,source,False
+1262,Mid-Enrollment Program Change,change.after-enrollment,train,source,False
+1263,Application Process,application.form-submission,train,source,False
+1264,Mid-Enrollment Program Change,change.after-enrollment,train,source,False
+1266,Scholarship Inquiry,scholarship.availability,train,source,False
+1267,Enrollment Schedule,schedule.reservation-window,train,source,False
+1269,Transferee Inquiry,transfer.credit-evaluation,train,source,False
+1270,Transferee Inquiry,transfer.credit-evaluation,train,source,False
+1271,Registrar Concern,registrar.document-request,train,source,False
+1272,Admission Requirements,admission.document-submission,train,wording_edited,False
+1273,Institutional USP / Program Comparison,comparison.obe,test,source,False
+1274,Program Inquiry,program.curriculum,train,source,False
+1275,Tuition Inquiry,tuition.tuition-estimate,train,source,False
+1276,Payment/Fee Concern,payment.payment-channel,train,source,False
+1277,Tuition Inquiry,tuition.tuition-estimate,train,source,False
+1278,Admission Requirements,admission.document-format,validation,source,False
+1279,Enrollment Schedule,schedule.class-end-or-calendar,train,source,False
+1280,Scholarship Inquiry,scholarship.availability,train,source,False
+1282,Enrollment Schedule,schedule.enrollment-window,train,source,False
+1283,Application Process,application.application-link,train,source,False
+1284,Transferee Inquiry,transfer.transfer-availability,test,source,False
+1286,Entrance Examination,exam.venue,train,source,False
+1287,Failed Exam/Retake,failed.retake,validation,source,False
+1288,Application Process,application.online-application,train,source,False
+1289,Transferee Inquiry,transfer.credit-evaluation,train,source,False
+1290,Mid-Enrollment Program Change,change.during-enrollment,train,source,False
+1291,Scholarship Inquiry,scholarship.eligibility,train,source,False
+1292,Admission Requirements,admission.program-checklist,test,source,False
+1293,Transferee Inquiry,transfer.transfer-availability,test,source,False
+1294,Tuition Inquiry,tuition.miscellaneous-cost,validation,source,False
+1295,Treasury Concern,treasury.billing-contact,train,source,False
+1296,Payment/Fee Concern,payment.payment-channel,train,source,False
+1297,Registrar Concern,registrar.document-turnaround,validation,source,False
+1298,Admission Requirements,admission.document-submission,train,wording_edited,False
+1299,Scholarship Inquiry,scholarship.application,train,source,False
+1300,Entrance Examination,exam.review-materials,validation,source,False
+1301,Application Process,application.amendment,test,source,False
+1302,Failed Exam/Retake,failed.alternate-program,train,source,False
+1303,Scholarship Inquiry,scholarship.availability,train,source,False
+1305,Scholarship Inquiry,scholarship.eligibility,train,source,False
+1306,Program Inquiry,program.curriculum,train,source,False
+1307,Admission Requirements,admission.program-checklist,test,source,False

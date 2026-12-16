@@ -1,0 +1,231 @@
+{
+  "original_rows": 1306,
+  "audit_flags": 127,
+  "status_counts": {
+    "retained": 1182,
+    "cleaned_duplicate": 99,
+    "audit_duplicate": 25
+  },
+  "retained_rows": 1182,
+  "provenance_retained": {
+    "source": 1042,
+    "wording_edited": 124,
+    "context_added": 16
+  },
+  "wording_edits_before_second_dedup": 178,
+  "relabels": [
+    {
+      "source_csv_record": 64,
+      "original_intent": "Tuition Inquiry",
+      "intent": "Payment/Fee Concern"
+    },
+    {
+      "source_csv_record": 213,
+      "original_intent": "Tuition Inquiry",
+      "intent": "Payment/Fee Concern"
+    },
+    {
+      "source_csv_record": 507,
+      "original_intent": "Program Inquiry",
+      "intent": "Institutional USP / Program Comparison"
+    }
+  ],
+  "synthetic_additions": 0,
+  "split_rows": {
+    "validation": 128,
+    "train": 926,
+    "test": 128
+  },
+  "family_count": 110,
+  "split_families": {
+    "validation": 21,
+    "train": 62,
+    "test": 27
+  },
+  "label_counts": {
+    "Admission Requirements": {
+      "train": 85,
+      "validation": 3,
+      "test": 18
+    },
+    "Application Process": {
+      "train": 83,
+      "validation": 11,
+      "test": 10
+    },
+    "Enrollment Schedule": {
+      "train": 58,
+      "validation": 7,
+      "test": 7
+    },
+    "Entrance Examination": {
+      "train": 40,
+      "validation": 5,
+      "test": 5
+    },
+    "Failed Exam/Retake": {
+      "train": 47,
+      "validation": 8,
+      "test": 7
+    },
+    "General Inquiry": {
+      "train": 11,
+      "validation": 6,
+      "test": 6
+    },
+    "Institutional USP / Program Comparison": {
+      "train": 32,
+      "validation": 3,
+      "test": 4
+    },
+    "Mid-Enrollment Program Change": {
+      "train": 44,
+      "validation": 5,
+      "test": 6
+    },
+    "Payment/Fee Concern": {
+      "train": 106,
+      "validation": 3,
+      "test": 2
+    },
+    "Program Inquiry": {
+      "train": 82,
+      "validation": 16,
+      "test": 15
+    },
+    "Registrar Concern": {
+      "train": 24,
+      "validation": 8,
+      "test": 8
+    },
+    "Scholarship Inquiry": {
+      "train": 87,
+      "validation": 14,
+      "test": 4
+    },
+    "Student Services Concern": {
+      "train": 21,
+      "validation": 3,
+      "test": 3
+    },
+    "Transferee Inquiry": {
+      "train": 53,
+      "validation": 17,
+      "test": 17
+    },
+    "Treasury Concern": {
+      "train": 32,
+      "validation": 4,
+      "test": 4
+    },
+    "Tuition Inquiry": {
+      "train": 121,
+      "validation": 15,
+      "test": 12
+    }
+  },
+  "label_family_counts": {
+    "Admission Requirements": {
+      "train": 1,
+      "validation": 3,
+      "test": 1
+    },
+    "Application Process": {
+      "train": 5,
+      "validation": 1,
+      "test": 5
+    },
+    "Enrollment Schedule": {
+      "train": 6,
+      "validation": 1,
+      "test": 2
+    },
+    "Entrance Examination": {
+      "train": 8,
+      "validation": 2,
+      "test": 1
+    },
+    "Failed Exam/Retake": {
+      "train": 3,
+      "validation": 1,
+      "test": 1
+    },
+    "General Inquiry": {
+      "train": 2,
+      "validation": 1,
+      "test": 1
+    },
+    "Institutional USP / Program Comparison": {
+      "train": 4,
+      "validation": 1,
+      "test": 2
+    },
+    "Mid-Enrollment Program Change": {
+      "train": 4,
+      "validation": 1,
+      "test": 2
+    },
+    "Payment/Fee Concern": {
+      "train": 1,
+      "validation": 3,
+      "test": 2
+    },
+    "Program Inquiry": {
+      "train": 5,
+      "validation": 1,
+      "test": 1
+    },
+    "Registrar Concern": {
+      "train": 3,
+      "validation": 1,
+      "test": 1
+    },
+    "Scholarship Inquiry": {
+      "train": 3,
+      "validation": 1,
+      "test": 4
+    },
+    "Student Services Concern": {
+      "train": 4,
+      "validation": 1,
+      "test": 1
+    },
+    "Transferee Inquiry": {
+      "train": 3,
+      "validation": 1,
+      "test": 1
+    },
+    "Treasury Concern": {
+      "train": 7,
+      "validation": 1,
+      "test": 1
+    },
+    "Tuition Inquiry": {
+      "train": 3,
+      "validation": 1,
+      "test": 1
+    }
+  },
+  "cross_split_overlaps": {
+    "source_record": 0,
+    "normalized_cleaned_text": 0,
+    "original_and_cleaned_program_slot_template": 0,
+    "family": 0
+  },
+  "target_ratios": [
+    0.8,
+    0.1,
+    0.1
+  ],
+  "solver": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+  "hashes": {
+    "train.csv": "c468c5e4270586b84edda73bd87a37b63ce9b08f8ba7c50236eaa8ad1591c8ef",
+    "validation.csv": "2a880bd6498e3e73280109976c644fcf1d926cef898b5b7b963c9ffaa1cc8a18",
+    "test.csv": "0fd7d39c6543b37e6b2c05df5497499619a319bc8984ae512a08170dc9142cd3",
+    "split_manifest.csv": "f20deb3ceae8137f1ac1eff574cfed5ef35aab863df2f9ad460cf375e43ac3aa",
+    "intents_cleaned.csv": "e96ec2d237bc44fd9bb15d21863c0e986d1dc122cf53d41a32edd8ce5067b9d3",
+    "intents_original.csv": "3fdab1cde49514a1d2abc819602787d92ecdf6164d8a111ea9df30fe586802cc",
+    "annotation_log.csv": "b6e8b8579b69f72de63b70ae88e230a271ed2b610bdd4b9cada16a1edba9506d",
+    "original_audit.zip": "af61949f30a5471ea6acd2b8c776a8eec71a4c360de25be643fe93e04dd01d39"
+  }
+}

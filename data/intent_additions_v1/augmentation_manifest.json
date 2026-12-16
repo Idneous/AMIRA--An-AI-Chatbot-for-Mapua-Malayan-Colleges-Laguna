@@ -1,0 +1,91 @@
+{
+  "schema": "amira_approved_augmentation_v1",
+  "batch_id": "amira_aug33_v1",
+  "expected_source_counts": {
+    "train": 926,
+    "validation": 128
+  },
+  "expected_addition_count": 33,
+  "expected_augmented_train_count": 959,
+  "source_split_sha256": {
+    "train.csv": "c468c5e4270586b84edda73bd87a37b63ce9b08f8ba7c50236eaa8ad1591c8ef",
+    "validation.csv": "2a880bd6498e3e73280109976c644fcf1d926cef898b5b7b963c9ffaa1cc8a18"
+  },
+  "file_sha256": {
+    "additions.csv": "8b7c2f7cf581a2bfdd9310db002d0d402e0874c8c4606bcccc4d55e7fccbbfd1",
+    "provenance.csv": "e6fab258ff237534134e0fddc708832957008ebea133143758e9b26f0e92c0e3",
+    "excluded_diagnostics.csv": "19595620cf8fe6cae68e7ebb39a3428bec1351cc1ff9a1ef006263a3513de94f",
+    "train_augmented_959.csv": "a8a54db14c45c3e73bc715bb41f01b65c0df417555a84b2d95551e2adb92dbb8"
+  },
+  "approved_candidate_ids": [
+    "SYN_A01_01",
+    "SYN_A01_02",
+    "SYN_A01_03",
+    "SYN_A02_01",
+    "SYN_A02_02",
+    "SYN_A02_03",
+    "SYN_A03_01",
+    "SYN_A03_02",
+    "SYN_A03_03",
+    "SYN_A07_01",
+    "SYN_A07_02",
+    "SYN_A07_03",
+    "SYN_P02_01",
+    "SYN_P02_02",
+    "SYN_P02_03",
+    "SYN_P03_01",
+    "SYN_P03_02",
+    "SYN_P03_03",
+    "SYN_E01_01",
+    "SYN_E01_02",
+    "SYN_E01_03",
+    "SYN_E02_01",
+    "SYN_E02_02",
+    "SYN_E02_03",
+    "SYN_S01_01",
+    "SYN_S01_02",
+    "SYN_S01_03",
+    "SYN_S02_01",
+    "SYN_S02_02",
+    "SYN_S02_03",
+    "SYN_G01_01",
+    "SYN_G01_02",
+    "SYN_G01_03"
+  ],
+  "excluded_candidate_ids": [
+    "SYN_A04_01",
+    "SYN_A04_02",
+    "SYN_A04_03",
+    "SYN_A05_01",
+    "SYN_A05_02",
+    "SYN_A05_03",
+    "SYN_A06_01",
+    "SYN_A06_02",
+    "SYN_A06_03",
+    "SYN_P01_01",
+    "SYN_P01_02",
+    "SYN_P01_03",
+    "SYN_R01_01",
+    "SYN_R01_02",
+    "SYN_R01_03"
+  ],
+  "excluded_group_ids": [
+    "SYN_A04",
+    "SYN_A05",
+    "SYN_A06",
+    "SYN_P01",
+    "SYN_R01"
+  ],
+  "approved_intent_counts": {
+    "Admission Requirements": 12,
+    "Program Inquiry": 6,
+    "Entrance Examination": 6,
+    "Scholarship Inquiry": 6,
+    "Registrar Concern": 3
+  },
+  "approval_scope": "Wording and labels accepted by the user; only the conservative 33-example candidate subset is included. No runtime model promotion authorized.",
+  "final_test_inspected": false,
+  "original_group_manifest_verified_here": false,
+  "group_manifest_note": "Original split_manifest.csv and validation.json were not uploaded. The training entry point verifies them on the user machine before loading models.",
+  "evaluation_note": "Known development concerns informed additions. Existing validation remains a development reference, not a new independent benchmark."
+}

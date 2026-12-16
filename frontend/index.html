@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AMIRA · Admissions assistant</title>
+<link rel="stylesheet" href="/widget-assets/widget.css">
+<script src="/widget-assets/widget.js" defer></script>
+</head>
+<body>
+<header class="site-head"><a class="brand" href="/widget"><span class="brand-mark">M</span><span>MAPÚA MALAYAN<br><strong>COLLEGES LAGUNA</strong></span></a><span class="prototype">AMIRA · DEVELOPMENT PREVIEW</span></header>
+<main class="landing"><div class="eyebrow">YOUR NEXT CHAPTER STARTS WITH A QUESTION</div><h1>A little guidance.<br>A world of possibilities.</h1><p>Explore programs, ask about admissions, and find your next step with AMIRA.</p><button id="hero-open" class="primary">Ask AMIRA <span aria-hidden="true">↗</span></button><div class="topics"><span>Admissions</span><span>Programs</span><span>Enrollment</span></div><p class="preview-note">Chat widget prototype. This page is a development preview, not the official admissions website.</p></main>
+<button id="launcher" class="launcher" aria-controls="widget" aria-expanded="true">Ask AMIRA <span aria-hidden="true">✦</span></button>
+<section id="widget" class="widget" aria-label="AMIRA chat assistant">
+<header class="chat-head"><div class="avatar" aria-hidden="true">A</div><div><h2>AMIRA</h2><p>Admissions & program assistant</p></div><button id="minimize" class="icon-button" aria-label="Minimize chat">−</button></header>
+<div class="toolbar"><span id="session-status">Connecting…</span><button id="new-chat" type="button">New chat</button></div>
+<div id="messages" class="messages" role="log" aria-label="Conversation" aria-live="polite" aria-relevant="additions"></div>
+<div id="suggestions" class="suggestions"><button data-question="Tell me about BS Computer Science.">Explore BS Computer Science</button><button data-question="According to the 2023-2024 handbook, what are the application requirements for incoming freshmen?">2023–2024 freshman requirements</button></div>
+<p id="notice" class="notice" role="status" aria-live="polite"></p>
+<div class="actions"><button id="contact-open">Counselor follow-up</button><button id="finish">Finish chat</button></div>
+<form id="chat-form" class="composer"><label for="query" class="sr-only">Your question</label><textarea id="query" rows="2" maxlength="4000" placeholder="What would you like to know?" required></textarea><button id="send" class="send" aria-label="Send message" type="submit">↑</button></form>
+<footer class="chat-footer">AI responses can contain errors. Check the cited sources.</footer>
+</section>
+<dialog id="contact-dialog" aria-labelledby="contact-title"><form id="contact-form"><div class="dialog-head"><div><div class="eyebrow">TAKE THE NEXT STEP</div><h2 id="contact-title">Stay in touch</h2></div><button type="button" id="contact-close" class="close" aria-label="Close contact form">×</button></div><p class="muted">Save your details for Admissions. Follow-up is optional. You can return here to update your details or withdraw consent.</p><div class="fields">
+<label>Full name<input name="full_name" autocomplete="name" minlength="2" maxlength="150"></label>
+<label>Email<input name="email" autocomplete="email" type="email" maxlength="254"></label>
+<label>Phone number<input name="phone_number" autocomplete="tel" type="tel" maxlength="30" placeholder="09… or +63…"></label>
+<label>Program of interest<input name="program_of_interest" maxlength="200" placeholder="e.g. BS Computer Science"></label>
+<div class="field-row"><label>City / municipality<input name="city" autocomplete="address-level2" maxlength="100"></label><label>Province<input name="province" autocomplete="address-level1" maxlength="100"></label></div>
+</div><label class="consent"><input name="follow_up_consent" type="checkbox"><span>I agree to be contacted by Admissions about my inquiry using the contact details I provide.</span></label><p class="muted small">Saving sends these details to AMIRA’s backend. Name, email, and phone are needed for a complete lead. All three plus consent are needed for a follow-up notification.</p><p id="contact-status" role="status"></p><button id="contact-save" class="primary" type="submit">Save details</button></form></dialog>
+</body></html>

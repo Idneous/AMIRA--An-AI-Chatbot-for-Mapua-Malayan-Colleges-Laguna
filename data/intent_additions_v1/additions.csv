@@ -1,0 +1,34 @@
+text,intent
+I am preparing my first college application. Which papers should I gather for the complete submission?,Admission Requirements
+Unang beses ko pong mag-aaplay sa kolehiyo. Ano-ano ang lahat ng dokumentong dapat kong ihanda?,Admission Requirements
+Incoming first-year student po ako. Puwede po bang makahingi ng full checklist ng application documents?,Admission Requirements
+I have already received an admission offer. What paperwork must I submit to complete my freshman enrollment?,Admission Requirements
+Natanggap na po ako bilang bagong mag-aaral sa kolehiyo. Anong mga dokumento ang kailangan para makapagpatala?,Admission Requirements
+Accepted freshman na po ako. Ano pong complete set of documents ang dadalhin ko sa enrollment?,Admission Requirements
+I am an overseas applicant whose first language is not English. Which English-proficiency documents should accompany my admission papers?,Admission Requirements
+Dayuhan po akong aplikante at hindi Ingles ang una kong wika. Anong katibayan ng kakayahan sa Ingles ang kailangan sa pagpasok?,Admission Requirements
+"Foreign applicant po ako, non-native English speaker. Kailangan po bang isama ang IELTS certificate sa admission documents?",Admission Requirements
+I finished senior high school two years ago and have never enrolled in college. Are additional documents required for my first college admission?,Admission Requirements
+Dalawang taon na po mula nang nagtapos ako ng senior high school at hindi pa ako nakapagkolehiyo. May dagdag bang dokumento para sa una kong pagpasok?,Admission Requirements
+Nag-gap year po ako after SHS pero never pa akong nag-college. Ano pong additional papers for freshman admission?,Admission Requirements
+Which kinds of entry-level work can a computer science graduate pursue with the skills taught in the degree?,Program Inquiry
+Anong mga trabahong maaaring pasukan ng nagtapos sa computer science gamit ang mga kasanayang natutuhan niya sa kurso?,Program Inquiry
+"Kung BSCS po ang kukunin ko, anong career options ang puwede pagkatapos ng graduation?",Program Inquiry
+"How much of the computer science curriculum concerns algorithms, software development, and research?",Program Inquiry
+"Sa kurikulum ng computer science, paano pinag-aaralan ang mga algorithm, paggawa ng software, at pananaliksik?",Program Inquiry
+"Sa BSCS subjects po, ano ang focus ng lessons tungkol sa algorithms at paggawa ng software?",Program Inquiry
+What is the purpose of the admission assessment that an applicant takes before entering college?,Entrance Examination
+Ano ang layunin ng pagsusulit na kinukuha ng aplikante bago makapasok sa kolehiyo?,Entrance Examination
+Para saan po ang entrance assessment bago ma-admit ang first-time college applicant?,Entrance Examination
+"As a first-time college applicant, am I required to take the school admission test before I can be admitted?",Entrance Examination
+"Bilang unang beses na aplikante sa kolehiyo, kailangan ko bang kumuha muna ng pagsusulit sa pagpasok bago matanggap?",Entrance Examination
+First application ko po sa college at wala pa akong na-take na test. Required ba muna ang entrance examination?,Entrance Examination
+Which supporting documents should I prepare for a financial-aid application as a new college student?,Scholarship Inquiry
+Anong mga dokumentong dapat kong ihanda para sa paghingi ng tulong-pinansiyal bilang bagong mag-aaral sa kolehiyo?,Scholarship Inquiry
+Freshman po ako na mag-aapply for scholarship. Ano pong papers ang kailangan para sa scholarship application?,Scholarship Inquiry
+How is a new student assessed for eligibility for education funding based on the family financial situation?,Scholarship Inquiry
+Paano sinusuri kung kuwalipikado ang bagong mag-aaral sa tulong-pinansiyal batay sa kalagayan ng kaniyang pamilya?,Scholarship Inquiry
+"For financial assistance po, ano ang tinitingnan sa family circumstances ng incoming college student?",Scholarship Inquiry
+My surname is misspelled on an official academic record already issued by the college. Which office can help correct it?,Registrar Concern
+Mali po ang baybay ng apelyido ko sa opisyal na rekord na inilabas ng kolehiyo. Saang tanggapan ako hihingi ng pagwawasto?,Registrar Concern
+May typo po sa surname ko sa issued transcript. Sino pong makakatulong para ma-correct ang official record?,Registrar Concern
